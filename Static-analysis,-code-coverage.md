@@ -33,3 +33,4 @@ The project's [Codecov](https://codecov.io/gh/baldan42/neo4j-drivers) page
 ## Room for improvement
 
 * Adding the [PMD](https://pmd.github.io) static analysis tool to the build system
+* Fixing CheckStyle warnings
