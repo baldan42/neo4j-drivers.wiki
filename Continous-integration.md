@@ -18,7 +18,7 @@ After the fork we made the following changes:
 
 The project's:
 * [AppVeyor](https://ci.appveyor.com/project/baldan42/neo4j-drivers) page
-* [Travis](https://ci.appveyor.com/project/baldan42/neo4j-drivers) page
+* [Travis](https://travis-ci.org/baldan42/neo4j-drivers) page
 
 ## Room for improvement
 
