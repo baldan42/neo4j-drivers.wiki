@@ -35,3 +35,4 @@ The project's [Codecov](https://codecov.io/gh/baldan42/neo4j-drivers) page
 
 * Adding the [PMD](https://pmd.github.io) static analysis tool to the build system
 * Fixing CheckStyle warnings
+* Sonar is only set up locally (analysis can be started manually), should be automated/integrated with the CI in the future
