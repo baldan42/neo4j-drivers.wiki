@@ -12,13 +12,13 @@ Contrary to initial impressions, the repository was in a sorry state regarding u
 After the fork we made the following changes:
 * removed misleading unit tests (PR: [#22](../pull/22))
 * added proper unit tests to `PrettyPrinter` (PR: [#22](../pull/22))
-* reworked existing unit tests for `Neo4jReactiveDriver` to actually act like unit tests (PR: [#22](../pull/21))
-* added some extra tests for `Neo4jReactiveSession` (PR: [#22](../pull/21))
+* reworked existing unit tests for `Neo4jReactiveDriver` to actually act like unit tests (PR: [#21](../pull/21))
+* added some extra tests for `Neo4jReactiveSession` (PR: [#21](../pull/21))
 * renamed existing unit tests to actually reflect what they're testing ([#21](../pull/21) and [#22](../pull/22))
 
 ## Results
 
-After recent changes the coverage is around `71%`. This isn't drastically different from the pre-fork state, but because of the issues outlined, the original repo had a realistic coverage of around zero.
+After recent changes the coverage is around `72%`. This isn't drastically different from the pre-fork state, but because of the issues outlined, the original repo had a realistic coverage of around zero.
 
 ## Room for improvement
 
