@@ -15,6 +15,7 @@ After the fork we made the following changes:
 ### Completed
 * setting up the online Codecov coverage analysis ([issue](../issues/5), [pull request](../pull/9))
 * setting up FindBugs, a Java static analysis tool: ([issue](../issues/5), [pull request](../pull/6))
+* adding Sonar static analysis tool: ([issue](../issues/5), [pull request](../pull/16))
 
 ### In need of finishing touches
 * adding Coverity support (needs to be moved to a Coverity project opened by the repo owner) (issues: [#5](../issues/5), [#15](../issues/15), pull requests: [#7](../pull/7), [#14](../pull/14))
