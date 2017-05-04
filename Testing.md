@@ -5,7 +5,7 @@ Unit testing provides a way to make changes to a codebase without the fear of br
 
 ## State before the fork
 
-Contrary to initial impressions, the repository was in a sorry state regarding unit tests. While some *were* available, they printed messages to the console, they didn't actually test any functionality. We would argue that this is even worse than having no unit tests at all: it provides a false sense of security and inflicated coverage metrics. The state of the issue is being tracker in [#20](../issues/20).
+Contrary to initial impressions, the repository was in a sorry state regarding unit tests. While some *were* available, they printed messages to the console, they didn't actually test any functionality. We would argue that this is even worse than having no unit tests at all: it provides a false sense of security and inflicated coverage metrics. The state of the issue is being tracked in [#20](../issues/20).
 
 ## Changes
 
