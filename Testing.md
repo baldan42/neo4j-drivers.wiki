@@ -19,7 +19,7 @@ After the fork we made the following changes:
 
 ## Results
 
-After recent changes the coverage is around `72%`. This isn't drastically different from the pre-fork state, but because of the issues outlined, the original repo had a realistic coverage of around zero.
+After recent changes the coverage is around `80%`. This isn't drastically different from the pre-fork state, but because of the issues outlined, the original repo had a realistic coverage of around zero.
 
 ## Room for improvement
 
