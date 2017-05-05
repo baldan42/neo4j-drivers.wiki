@@ -15,7 +15,7 @@ After the fork we made the following changes:
 * reworked existing unit tests for `Neo4jReactiveDriver` to actually act like unit tests (PR: [#21](../pull/21))
 * added some extra tests for `Neo4jReactiveSession` (PR: [#21](../pull/21))
 * renamed existing unit tests to actually reflect what they're testing ([#21](../pull/21) and [#22](../pull/22))
-* added some unit tests to EmbeddedTestkitDriver and EmbeddedTestkitSession [#25](../pull/25))
+* added some unit tests to EmbeddedTestkitDriver and EmbeddedTestkitSession ([#25](../pull/25))
 
 ## Results
 
